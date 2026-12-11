@@ -38,7 +38,6 @@ const resumeEn: Resume = {
 						"Defined requirements and page layouts directly with the business team and coordinated QA and launch without a dedicated product manager or designer",
 						"Designed and built an AI translation and review workspace for the English edition, connecting style-guide and glossary-based translation with review by an external translator",
 						"Automated daily visitor and order reports in Slack and established search acquisition foundations through SEO and shopping-feed integration",
-						"Verified completed payments on the server and used order IDs to track purchases by acquisition channel in GA4 and Meta",
 						"Regularly analyzed marketing campaign results alongside GA4 data on how visitors found and bought products, then proposed and built features to improve the shopping experience",
 						"Tested promotional banners and analyzed click and purchase patterns to design and launch a set of all nine issues with a choice of free gift. Average order value for Nov 11–24 was **up 90.1%** compared with the previous two weeks (from the ₩30,000s to the ₩70,000s)",
 						"Proposed and ran ChatGPT Ads campaigns tailored to three conversation topics",
