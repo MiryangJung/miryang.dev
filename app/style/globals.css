@@ -93,3 +93,7 @@
 @page {
   margin: 14mm 12mm;
 }
+
+@page resume {
+  margin: calc(14mm - 10px) 12mm;
+}

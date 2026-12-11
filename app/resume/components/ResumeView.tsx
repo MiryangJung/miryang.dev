@@ -127,13 +127,16 @@ export default function ResumeView({
 				))}
 			</section>
 
-			<section className="my-5">
+			<section className="my-5 print:mb-0">
 				<h2 className="text-lg font-bold text-gray-900 dark:text-gray-100 mb-4">
 					Other Experience
 				</h2>
 
 				{resume.otherExperience.map((item) => (
-					<div className="flex flex-col gap-1 mb-5" key={item.name}>
+					<div
+						className="flex flex-col gap-1 mb-5 print:last:mb-0"
+						key={item.name}
+					>
 						<h3 className="text font-bold text-gray-900 dark:text-white">
 							{item.name}
 						</h3>
