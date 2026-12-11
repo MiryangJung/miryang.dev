@@ -10,6 +10,14 @@ type LangSwitch = {
 	label: string;
 };
 
+function renderBulletText(text: string) {
+	return text
+		.split(/\*\*([^*]+)\*\*/g)
+		.map((part, index) =>
+			index % 2 === 1 ? <strong key={index}>{part}</strong> : part,
+		);
+}
+
 export default function ResumeView({
 	resume,
 	langSwitch,
@@ -98,7 +106,7 @@ export default function ResumeView({
 											>
 												<span>·</span>
 												<span className=" dark:text-gray-300 break-keep">
-													{doItem}
+													{renderBulletText(doItem)}
 												</span>
 											</div>
 										);
