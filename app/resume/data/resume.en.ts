@@ -34,7 +34,6 @@ const resumeEn: Resume = {
 						"Brand site and direct-to-consumer store for Magazine C, a documentary magazine about chairs.",
 					link: "https://chairmagazine-c.com/en",
 					do: [
-						"Designed and built the brand site, store, content admin, and database as the sole developer; launched in about two months to establish a direct sales channel for magazines and merchandise (Jun 2026)",
 						"Integrated PortOne/KCP, two local payment wallets, VAT-exempt book sales, and member/guest coupons; established workflows from payment approval through fulfillment and refunds",
 						"Defined requirements and page layouts directly with the business team and coordinated QA and launch without a dedicated product manager or designer",
 						"Designed and built an AI translation and review workspace for the English edition, connecting style-guide and glossary-based translation with review by an external translator",
